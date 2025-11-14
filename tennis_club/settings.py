@@ -106,10 +106,6 @@ DATABASES = {
 # Password validation
 # https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
 
-# AWS Configuration
-# AWS_ACCESS_KEY_ID ='${AWS_ACCESS_KEY_ID}'
-# AWS_SECRET_ACCESS_KEY = '${AWS_SECRET_ACCESS_KEY}'
-# AWS_REGION = '${AWS_REGION}'
 
 
 AUTH_PASSWORD_VALIDATORS = [
