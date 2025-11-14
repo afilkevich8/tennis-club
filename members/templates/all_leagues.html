@@ -1,0 +1,17 @@
+{% extends "master.html"%}
+
+{% block title%}
+My tennis club -  leagues
+{%endblock %}
+
+{%block content%}
+<p><a href="/">HOME</a></p>
+
+<h1>Leagues</h1>
+<ul>
+    {%for l in leagues%}
+      <li><a href="details/{{l.id}}"> {{l.name}}</a>. Members:{{l.member_count}}</li>
+
+    {%endfor%}
+</ul>
+{%endblock%}

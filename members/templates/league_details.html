@@ -1,0 +1,21 @@
+{% extends "master.html"%}
+
+{% block title%}
+League: {{league.name}}
+{%endblock %}
+
+{%block content%}
+<h1>{{league.name}}</h1>
+<p>Created: {{league.created_date}}</p>
+
+<h2>Members:</h2>
+<ul>
+    {%for member in league.member_set.all%}
+      <li><a href="/members/details/{{member.id}}">{{member.firstname}} {{member.lastname}}</a></li>
+    {%empty%}
+      <li>No members in this league</li>
+    {%endfor%}
+</ul>
+
+<p><a href="/leagues">Back to Leagues</a></p>
+{%endblock%}
